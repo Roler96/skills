@@ -1,0 +1,2 @@
+# skills
+Custom skills collection
